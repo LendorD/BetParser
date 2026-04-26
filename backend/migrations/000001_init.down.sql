@@ -1,0 +1,10 @@
+DROP TABLE IF EXISTS prediction_factors;
+DROP TABLE IF EXISTS predictions;
+DROP TABLE IF EXISTS match_stats;
+DROP TABLE IF EXISTS draft_items;
+DROP TABLE IF EXISTS matches;
+DROP TABLE IF EXISTS heroes;
+DROP TABLE IF EXISTS patches;
+DROP TABLE IF EXISTS tournaments;
+DROP TABLE IF EXISTS players;
+DROP TABLE IF EXISTS teams;
